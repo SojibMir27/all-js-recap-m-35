@@ -242,3 +242,77 @@
 
 // const removeArrayAdd = [...remainingProducts,newData];
 // console.log(removeArrayAdd)
+
+/** false value */
+// 0, -0 , "", flase, null, undefined
+/** truthy value */
+// "hlw true", 483, {}, [], true
+
+// const test = "";
+// if (test) {
+//   console.log("this value is true");
+// } else {
+//   console.log("this value is false");
+// }
+
+//Tarnary operator
+// test?console.log("this value is true"):console.log("this value is false")
+
+// Multi line tarnary oparetor
+// const num = 100;
+
+// const result = num >= 10 && num < 20 ? "value is true ✅" : "false ❌";
+// console.log(result)
+
+// Tarnary operator with function
+// const isActive = false;
+
+// const showUser = () => console.log("Show User Green");
+
+// const hideUser = () => console.log("Hide User");
+
+// isActive ? showUser() : hideUser();
+
+// // true hole show korbe but false hole no output
+// isActive && showUser();
+
+// // false hole show korbe but true hole no output
+// isActive || hideUser();
+
+// let num = "10";
+
+// const result = num - 1;
+// console.log(typeof result); // (+) er khetre string ke number a convert korte parena but baki all string ke js defult vabe number a rupantirito kore ney
+
+/** Local Storage */
+// const handleAddToStorage = () => {
+//   const name = document.getElementById("name").value;
+//   const id = document.getElementById("id").value;
+//   const data = { id, name };
+//   localStorage.setItem(id, JSON.stringify(data)); // object or array  rakhar somoy must JSON.stringify(data) kore dite hobe.
+// };
+
+// const stor = localStorage.getItem("0111");
+// console.log(JSON.parse(stor)); // normal object
+
+// const handleClear = () => {
+//   localStorage.clear();
+// };
+
+/**---------------Bracket Notation------------------*/
+// const person = {
+//   name: "hero alam",
+//   age: 20,
+//   friends: ["korim", "rohim", "johim"],
+//   salay: 40000,
+//   10: 'hero name only'
+// };
+
+// // const heroName = person.name      // 1st way dot use only
+// // console.log(heroName)
+
+//  const heroName = person['10']  // importent case ['key name']
+// console.log(heroName)
+
+
+
